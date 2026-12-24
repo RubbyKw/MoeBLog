@@ -39,7 +39,7 @@
 
 ### 一键部署
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/KonoLLo/MoeBLog)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/RubbyKw/MoeBLog)
 
 点击按钮后授权 Cloudflare 账号，Workers Builds 会按 `wrangler.toml` 自动执行 `npm run build`，再绑定 D1 `DB` 与 KV `CACHE`（R2 `IMG_BUCKET` 可选）即可完成部署。
  
