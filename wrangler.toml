@@ -35,9 +35,9 @@ binding = "CACHE"
 
 # 绑定站点已有的公开图床 R2 桶；不创建/迁移内容，也不改变后台当前选择的存储驱动。
 # 该桶仅用于可公开读取的图床对象；请勿存放私密内容。
-[[r2_buckets]]
-binding = "IMG_BUCKET"
-bucket_name = "hidekk"
+# [[r2_buckets]]
+# binding = "IMG_BUCKET"
+# bucket_name = "moeblog-img"
 
 [vars]
 # 会话与播放地址的签名密钥。change-me / 未设置时 Worker 会自动生成随机密钥并存进 D1；
